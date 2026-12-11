@@ -1,0 +1,3 @@
+-keep class ua.ovdp.tracker.data.backup.** { *; }
+-keep class ua.ovdp.tracker.data.remote.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
